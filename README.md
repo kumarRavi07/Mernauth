@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 MERN Auth Demo (Simple)
 =======================
 
@@ -20,3 +21,6 @@ Notes:
   - Frontend uses fetch to POST to http://localhost:5000/api/auth. If backend runs on different host/port,
     update API_BASE in frontend/index.html (line near top).
   - This is a minimal educational example. For production, follow security best practices.
+=======
+# Mernauth
+>>>>>>> ce5f6814b0cd899162579d72f2538d53c8dc9ae7
